@@ -15,7 +15,7 @@
 </script>
 
 <svelte:head>
-	<title>HCT Tonal Palette</title>
+	<title>HCT Color Picker &amp; Tonal Palette Generator</title>
 </svelte:head>
 
 <section>
